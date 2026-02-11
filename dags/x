@@ -1,0 +1,18 @@
+t1 = PythonOperator(
+    task_id="extract",
+    python_callable=extract,
+    provide_context=True
+)
+
+t2 = PythonOperator(
+    task_id="transform",
+    python_callable=transform,
+    provide_context=True
+)
+
+t3 = PythonOperator(
+    task_id="load",
+    python_callable=load,
+    provide_context=True
+)
+
